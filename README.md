@@ -6,6 +6,8 @@
 
 ## 安装方式
 
+可通过 OpenShelf 游戏内伴侣一键热装（[商店详情页](https://openshelf.acmods.cn/apps/csp-controller-tweaks)）。如需使用 ZIP 安装，请按以下步骤操作。
+
 1. 从 [Releases](https://github.com/AssettoCN/app-csp-controller-tweaks/releases/tag/v1.1.0-cn.1) 下载 `app-csp-controller-tweaks-v1.1.0-cn.1.zip`。请使用发布附件中的安装包。
 2. 把 ZIP 拖入 Content Manager 确认安装，或将包内的 `apps/` 解压到游戏根目录。安装后，`assettocorsa/apps/lua/csp-controller-tweaks/` 下应直接包含 `manifest.ini`、`csp-controller-tweaks.lua`、`icon.png` 和 `LICENSE`，其余文件保持原有相对路径。
 3. 进入赛道，在右侧应用栏中打开「控制器调校」。独立目录 `csp-controller-tweaks` 可避免覆盖 CSP 自带的 `ControllerTweaks`。使用 OpenShelf 伴侣时请安装 CSP 0.3.x（基线 0.3.1 build 4302+）。
